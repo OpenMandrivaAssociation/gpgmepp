@@ -3,7 +3,7 @@
 %define devname %mklibname gpgmepp -d
 
 Name:		gpgmepp
-Version:	2.0.0
+Version:	2.1.0
 Release:	1
 Source0:	https://gnupg.org/ftp/gcrypt/gpgmepp/gpgmepp-%{version}.tar.xz
 Summary:	C++ bindings to GPGme
