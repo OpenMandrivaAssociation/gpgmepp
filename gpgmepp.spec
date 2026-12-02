@@ -4,10 +4,10 @@
 
 Name:		gpgmepp
 Version:	2.1.0
-Release:	1
+Release:	2
 Source0:	https://gnupg.org/ftp/gcrypt/gpgmepp/gpgmepp-%{version}.tar.xz
 Summary:	C++ bindings to GPGme
-URL:		https://github.com/gpgme++/gpgme++
+URL:		https://gnupg.org/software/gpgme/index.html
 License:	LGPL
 Group:		System/Libraries
 BuildRequires:	pkgconfig(gpgme)
